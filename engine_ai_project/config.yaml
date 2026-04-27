@@ -1,0 +1,49 @@
+project:
+  name: "methanol_diesel_engine_ai"
+  random_state: 42
+  output_dir: "outputs"
+
+data:
+  file_path: "data/engine_dataset_template.csv"
+  target_columns:
+    - Pcyl
+    - HRR
+    - BMEP
+    - BSFC
+    - BTE
+    - NOx
+    - CO
+  test_size: 0.2
+  scaler: "standard"   # standard | minmax
+  handle_missing: "median"
+  outlier_method: "iqr" # iqr | isolation_forest | none
+  use_pca: false
+  pca_n_components: 0.95
+
+training:
+  enable_automl: true
+  enable_stacking: true
+  optuna_trials: 20
+  deep_epochs: 50
+  batch_size: 32
+  learning_rate: 0.001
+  checkpoint_every: 10
+
+rl:
+  total_timesteps: 30000
+  algo: "PPO" # DQN | PPO | SAC | TD3
+  max_steps_per_episode: 50
+  checkpoint_freq: 5000
+
+optimization:
+  pop_size: 80
+  n_gen: 120
+  algorithm: "NSGA2" # NSGA2 | NSGA3 | MOEAD | MOPSO
+
+visualization:
+  style: "seaborn-v0_8-whitegrid"
+  dpi: 600
+
+user:
+  email: "736313081@qq.com"
+  name: "BVB11LJZREUS"

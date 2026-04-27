@@ -1,0 +1,36 @@
+target,feature,importance
+Pcyl,Compression Ratio,1.6423561765224453
+Pcyl,Methanol Injection Quantity,0.18133402183633024
+Pcyl,Methanol Injection Duration,-0.0003006728053972396
+Pcyl,Diesel Injection Duration,0.014586411102129293
+Pcyl,Injection Interval,0.1638179278507177
+HRR,Compression Ratio,0.003911958278186878
+HRR,Methanol Injection Quantity,1.533431077340424
+HRR,Methanol Injection Duration,0.15794375232423655
+HRR,Diesel Injection Duration,0.007587183185742696
+HRR,Injection Interval,0.05762706218220209
+BMEP,Compression Ratio,1.2328753253684446
+BMEP,Methanol Injection Quantity,0.5296288156670913
+BMEP,Methanol Injection Duration,-0.0008178932571853426
+BMEP,Diesel Injection Duration,0.0018892074805196058
+BMEP,Injection Interval,0.027847429360048203
+BSFC,Compression Ratio,0.5585465102338629
+BSFC,Methanol Injection Quantity,0.12245315859906938
+BSFC,Methanol Injection Duration,-0.002236141575721706
+BSFC,Diesel Injection Duration,0.00037134185687436315
+BSFC,Injection Interval,0.7197961540801117
+BTE,Compression Ratio,1.1051051924634476
+BTE,Methanol Injection Quantity,0.3076236235380064
+BTE,Methanol Injection Duration,-0.00035144747199180595
+BTE,Diesel Injection Duration,-0.0005143664596072184
+BTE,Injection Interval,0.25510137161713914
+NOx,Compression Ratio,1.258337541884502
+NOx,Methanol Injection Quantity,0.2671049869868174
+NOx,Methanol Injection Duration,-0.0013858682093571884
+NOx,Diesel Injection Duration,-0.0009357084346950928
+NOx,Injection Interval,0.1623296456406514
+CO,Compression Ratio,0.10682512201803684
+CO,Methanol Injection Quantity,0.894352501737164
+CO,Methanol Injection Duration,0.0008760727110621591
+CO,Diesel Injection Duration,0.00019792983084726545
+CO,Injection Interval,0.47619441474536633
